@@ -1,20 +1,36 @@
 # Alpha Global EU
 
-> Alpha Global EU – your B2B partner in Europe. E-commerce distribution, fulfilment, wholesale and import from China to the European market. Warsaw, Poland.
+> Alpha Global EU – your B2B partner in Europe. E-commerce distribution, fulfillment, wholesale and import from China to the European market. Warsaw, Poland.
 
 Alpha Global EU is the trading name of ALPHA GLOBAL Sp. z o.o., a B2B company based in Warsaw, Poland.
-We are your single point of contact for e-commerce distribution, fulfilment and logistics across the European market.
+We are your single point of contact for e-commerce distribution, fulfillment and logistics across the European market.
 
 ## Services
 
-- **E-Commerce & Sales**: Active sales channels on European e-commerce platforms. We handle listings, orders, customer service and returns. (FBA, FBM, Fulfilment, Order handling)
+- **E-Commerce & Sales**: Active sales channels on European e-commerce platforms. We handle listings, orders, customer service and returns. (FBA, FBM, Fulfillment, Order handling)
 - **Wholesale & Distribution**: Wholesale distribution to dealers, retail chains and B2B partners across Europe. Flexible terms and direct cooperation.
 - **Import & Sourcing**: Direct sourcing of goods and spare parts — quality control, transport coordination and customs clearance handled by us.
+
+## Network (one partner, the whole chain)
+
+Every channel and every step from factory to shelf, connected in one place:
+
+- Sales: E-Commerce (Amazon, Allegro, own platform, dropshipping), B2B wholesale (dealers, retail chains)
+- Sourcing: import from China, supplier search and selection, quality control before shipping, cooperation with manufacturers
+- Logistics: transport by rail, sea or air, customs clearance, warehouse, fulfillment, returns
+- Service: support in Polish, English, German, Russian and Ukrainian, direct contact
+
+## Routes China → Poland
+
+- Rail (FCL / LCL), via Khorgos
+- Sea (FCL / LCL), via Malacca and Suez
+- Air (urgent shipments)
+- Hubs: Yiwu (China) and Warsaw (Poland)
 
 ## Active sales channels
 
 - Amazon EU (FBA, FBM, Pan-EU)
-- Allegro PL (marketplace, fulfilment)
+- Allegro PL (marketplace, fulfillment)
 - B2B wholesale (PL, DE, EU; import from China)
 
 ## For manufacturers
@@ -29,7 +45,7 @@ We are open to working with manufacturers seeking a distribution channel in the 
 
 - Reliability: We meet deadlines. We communicate clearly. No surprises.
 - Fast execution: Flat structures, quick decisions — from enquiry to action without unnecessary bureaucracy.
-- Direct contact: You talk to the people who actually fulfil your order.
+- Direct contact: You talk to the people who actually fulfill your order.
 - Fair terms: Direct relationships with suppliers and partners — no unnecessary middlemen.
 
 ## Contact
