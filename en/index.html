@@ -23,6 +23,7 @@
 <link rel="preconnect" href="https://fonts.bunny.net" crossorigin="">
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800|inter:300,400,500&amp;display=swap">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/motion.css?v=1">
 <script>document.documentElement.className='js'</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.alpha-global.eu/#org","name":"Alpha Global EU","legalName":"ALPHA GLOBAL Sp. z o.o.","url":"https://www.alpha-global.eu/","foundingDate":"2026","description":"Alpha Global EU – your B2B partner in Europe. E-commerce distribution, fulfillment, wholesale and import from China for the European market. Warsaw, Poland.","email":"info@alpha-global.eu","vatID":"PL1133191206","address":{"@type":"PostalAddress","streetAddress":"ul. Ostrobramska 101A / 301","postalCode":"04-041","addressLocality":"Warszawa","addressCountry":"PL"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"info@alpha-global.eu","url":"https://wa.me/48518771793","availableLanguage":["pl","en","de","ru","uk"]},"areaServed":"EU","knowsLanguage":["pl","en","de","ru","uk"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What we do","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-Commerce & Sales","description":"Active sales channels on European e-commerce platforms. We handle listings, orders, customer service and returns.","provider":{"@id":"https://www.alpha-global.eu/#org"},"areaServed":"EU"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Wholesale & Distribution","description":"Wholesale distribution to dealers, retail chains and B2B partners across Europe. Flexible terms and direct cooperation.","provider":{"@id":"https://www.alpha-global.eu/#org"},"areaServed":"EU"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Import & Sourcing","description":"Direct procurement of goods and spare parts — quality control, transport coordination and customs clearance on our side.","provider":{"@id":"https://www.alpha-global.eu/#org"},"areaServed":"EU"}}]}},{"@type":"WebSite","@id":"https://www.alpha-global.eu/#site","url":"https://www.alpha-global.eu/","name":"Alpha Global EU","publisher":{"@id":"https://www.alpha-global.eu/#org"},"inLanguage":["pl","en","de","ru","uk"]},{"@type":"WebPage","@id":"https://www.alpha-global.eu/en/#page","url":"https://www.alpha-global.eu/en/","name":"Alpha Global EU – E-Commerce Distribution, Wholesale, Import | Warsaw","description":"Alpha Global EU – your B2B partner in Europe. E-commerce distribution, fulfillment, wholesale and import from China for the European market. Warsaw, Poland.","inLanguage":"en","isPartOf":{"@id":"https://www.alpha-global.eu/#site"},"about":{"@id":"https://www.alpha-global.eu/#org"}}]}</script>
 <!-- Google Analytics 4 -->
@@ -43,6 +44,7 @@
 </a>
 <ul class="n-links">
 <li><a href="#uslugi">Services</a></li>
+<li><a href="#siec">Network</a></li>
 <li><a href="#partner">Partner</a></li>
 <li><a href="#onas">About</a></li>
 <li><a href="#kontakt">Contact</a></li>
@@ -74,35 +76,13 @@
 <a href="#uslugi" class="btn-ghost">Our services</a>
 </div>
 </div>
-<aside class="hero-panel rv-h">
-<div class="hero-panel-inner">
-<div class="hp-label">Active channels</div>
-<div class="hp-row">
-<div class="hp-icon"><svg viewBox="0 0 24 24"><path d="M20 12V22H4V12M22 7H2v5h20V7zM12 22V7M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"></path></svg></div>
-<div>
-<div class="hp-title">Amazon EU</div>
-<div class="hp-sub">FBA · FBM · Pan-EU</div>
+<div class="hero-globe rv-h">
+<canvas id="globe" aria-label="Interactive globe: sourcing in China, distribution from Warsaw across Europe" role="img"></canvas>
+<div class="pin u" data-city="warsaw"><span><b><i></i>Warsaw</b><small>Hub</small></span></div>
+<div class="pin" data-city="yiwu"><span><b><i></i>Yiwu</b><small>Hub</small></span></div>
+<div class="globe-hint">⟲ drag to rotate</div>
+<div class="focus" role="group"><button data-f="eu" class="on">Europe</button><button data-f="cn">China</button><button data-f="free">Free spin</button></div>
 </div>
-<span class="hp-badge" style="text-transform:uppercase">active</span>
-</div>
-<div class="hp-row">
-<div class="hp-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg></div>
-<div>
-<div class="hp-title">Allegro PL</div>
-<div class="hp-sub">Marketplace · Fulfillment</div>
-</div>
-<span class="hp-badge" style="text-transform:uppercase">active</span>
-</div>
-<div class="hp-row">
-<div class="hp-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg></div>
-<div>
-<div class="hp-title">B2B Wholesale</div>
-<div class="hp-sub">PL · DE · EU · Import CN</div>
-</div>
-<span class="hp-badge" style="text-transform:uppercase">active</span>
-</div>
-</div>
-</aside>
 </div>
 </section>
 <div class="divider"></div>
@@ -148,6 +128,35 @@
 <span class="sc-tag">Customs clearance</span>
 </div>
 </div>
+</div>
+</div>
+</section>
+<div class="divider"></div>
+<section class="section" id="siec" aria-labelledby="net-heading">
+<div class="wrap">
+<div class="section-head center rv">
+<span class="section-label" data-g="label">The network</span>
+<h2 id="net-heading" class="section-title" data-g="h2">One partner. The whole chain.</h2>
+<p class="section-sub" data-g="sub">Every channel and every step from factory to shelf, connected in one place: Alpha Global.</p>
+</div>
+<div class="gbox rv" id="gbox"><canvas id="gc" aria-hidden="true"></canvas><div class="gcard" id="gcard"></div></div>
+<div class="glegend" id="glegend"></div>
+<p class="ghint" data-g="hint">Drag nodes · hover to see connections · click for details</p>
+</div>
+</section>
+<div class="divider"></div>
+<section class="section" id="trasy" aria-labelledby="rt-heading">
+<div class="wrap">
+<div class="section-head center rv">
+<span class="section-label">Routes</span>
+<h2 id="rt-heading" class="section-title">From China to Poland</h2>
+<p class="section-sub">By rail, sea or air — we choose the route that fits your goods and deadline.</p>
+</div>
+<div class="rm-wrap rv">
+<section class="rm" data-rm aria-label="From China to Poland">
+<div class="rm-stage" data-stage><svg class="rm-svg" viewBox="0 0 1000 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-svg></svg></div>
+<div class="rm-tabs" role="tablist" data-tabs></div>
+</section>
 </div>
 </div>
 </section>
@@ -387,6 +396,9 @@
 <span>WhatsApp</span>
 </a>
 <script src="/site.js" defer=""></script>
+<script src="/motion-mask.js?v=1" defer=""></script>
+<script src="/motion.js?v=1" defer=""></script>
+<script src="/route-map.js?v=1" defer=""></script>
 <!-- Meta Pixel -->
 <script>
 !function(f,b,e,v,n,t,s)
