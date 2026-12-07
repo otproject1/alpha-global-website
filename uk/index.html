@@ -23,6 +23,7 @@
 <link rel="preconnect" href="https://fonts.bunny.net" crossorigin="">
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800|inter:300,400,500&amp;display=swap">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/motion.css?v=1">
 <script>document.documentElement.className='js'</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.alpha-global.eu/#org","name":"Alpha Global EU","legalName":"ALPHA GLOBAL Sp. z o.o.","url":"https://www.alpha-global.eu/","foundingDate":"2026","description":"Alpha Global EU – ваш B2B-партнер у Європі. Дистрибуція e-commerce, фулфілмент, оптова торгівля та імпорт із Китаю на європейський ринок. Варшава, Польща.","email":"info@alpha-global.eu","vatID":"PL1133191206","address":{"@type":"PostalAddress","streetAddress":"ul. Ostrobramska 101A / 301","postalCode":"04-041","addressLocality":"Warszawa","addressCountry":"PL"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"info@alpha-global.eu","url":"https://wa.me/48518771793","availableLanguage":["pl","en","de","ru","uk"]},"areaServed":"EU","knowsLanguage":["pl","en","de","ru","uk"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Що ми робимо","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-Commerce і продажі","description":"Активні канали продажів на європейських платформах. Лістинги, замовлення, обслуговування клієнтів та повернення.","provider":{"@id":"https://www.alpha-global.eu/#org"},"areaServed":"EU"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Опт і дистрибуція","description":"Оптова дистрибуція дилерам, торговим мережам та B2B-партнерам по всій Європі. Гнучкі умови та пряма співпраця.","provider":{"@id":"https://www.alpha-global.eu/#org"},"areaServed":"EU"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Імпорт і сорсинг","description":"Прямі закупівлі товарів та запчастин — контроль якості, координація транспорту та митне оформлення з нашого боку.","provider":{"@id":"https://www.alpha-global.eu/#org"},"areaServed":"EU"}}]}},{"@type":"WebSite","@id":"https://www.alpha-global.eu/#site","url":"https://www.alpha-global.eu/","name":"Alpha Global EU","publisher":{"@id":"https://www.alpha-global.eu/#org"},"inLanguage":["pl","en","de","ru","uk"]},{"@type":"WebPage","@id":"https://www.alpha-global.eu/uk/#page","url":"https://www.alpha-global.eu/uk/","name":"Alpha Global EU – дистрибуція e-commerce, опт, імпорт | Варшава","description":"Alpha Global EU – ваш B2B-партнер у Європі. Дистрибуція e-commerce, фулфілмент, оптова торгівля та імпорт із Китаю на європейський ринок. Варшава, Польща.","inLanguage":"uk","isPartOf":{"@id":"https://www.alpha-global.eu/#site"},"about":{"@id":"https://www.alpha-global.eu/#org"}}]}</script>
 <!-- Google Analytics 4 -->
@@ -43,6 +44,7 @@
 </a>
 <ul class="n-links">
 <li><a href="#uslugi">Послуги</a></li>
+<li><a href="#siec">Мережа</a></li>
 <li><a href="#partner">Партнери</a></li>
 <li><a href="#onas">Про нас</a></li>
 <li><a href="#kontakt">Контакт</a></li>
@@ -74,35 +76,13 @@
 <a href="#uslugi" class="btn-ghost">Наші послуги</a>
 </div>
 </div>
-<aside class="hero-panel rv-h">
-<div class="hero-panel-inner">
-<div class="hp-label">Активні канали</div>
-<div class="hp-row">
-<div class="hp-icon"><svg viewBox="0 0 24 24"><path d="M20 12V22H4V12M22 7H2v5h20V7zM12 22V7M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"></path></svg></div>
-<div>
-<div class="hp-title">Amazon EU</div>
-<div class="hp-sub">FBA · FBM · Pan-EU</div>
+<div class="hero-globe rv-h">
+<canvas id="globe" aria-label="Інтерактивний глобус: закупівля в Китаї, дистрибуція з Варшави по Європі" role="img"></canvas>
+<div class="pin u" data-city="warsaw"><span><b><i></i>Варшава</b><small>Hub</small></span></div>
+<div class="pin" data-city="yiwu"><span><b><i></i>Іу</b><small>Hub</small></span></div>
+<div class="globe-hint">⟲ тягніть, щоб обертати</div>
+<div class="focus" role="group"><button data-f="eu" class="on">Європа</button><button data-f="cn">Китай</button><button data-f="free">Вільно</button></div>
 </div>
-<span class="hp-badge" style="text-transform:uppercase">активний</span>
-</div>
-<div class="hp-row">
-<div class="hp-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg></div>
-<div>
-<div class="hp-title">Allegro PL</div>
-<div class="hp-sub">Marketplace · Fulfillment</div>
-</div>
-<span class="hp-badge" style="text-transform:uppercase">активний</span>
-</div>
-<div class="hp-row">
-<div class="hp-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg></div>
-<div>
-<div class="hp-title">B2B Wholesale</div>
-<div class="hp-sub">PL · DE · EU · Import CN</div>
-</div>
-<span class="hp-badge" style="text-transform:uppercase">активний</span>
-</div>
-</div>
-</aside>
 </div>
 </section>
 <div class="divider"></div>
@@ -148,6 +128,35 @@
 <span class="sc-tag">Митниця</span>
 </div>
 </div>
+</div>
+</div>
+</section>
+<div class="divider"></div>
+<section class="section" id="siec" aria-labelledby="net-heading">
+<div class="wrap">
+<div class="section-head center rv">
+<span class="section-label" data-g="label">Мережа</span>
+<h2 id="net-heading" class="section-title" data-g="h2">Один партнер — весь ланцюг.</h2>
+<p class="section-sub" data-g="sub">Кожен канал і кожен етап, від фабрики до полиці, — в одному місці: Alpha Global.</p>
+</div>
+<div class="gbox rv" id="gbox"><canvas id="gc" aria-hidden="true"></canvas><div class="gcard" id="gcard"></div></div>
+<div class="glegend" id="glegend"></div>
+<p class="ghint" data-g="hint">Перетягуйте вузли · наведіть, щоб побачити зв’язки · клік — подробиці</p>
+</div>
+</section>
+<div class="divider"></div>
+<section class="section" id="trasy" aria-labelledby="rt-heading">
+<div class="wrap">
+<div class="section-head center rv">
+<span class="section-label">Маршрути</span>
+<h2 id="rt-heading" class="section-title">З Китаю до Польщі</h2>
+<p class="section-sub">Залізницею, морем або авіа — підбираємо маршрут під ваш товар і терміни.</p>
+</div>
+<div class="rm-wrap rv">
+<section class="rm" data-rm aria-label="З Китаю до Польщі">
+<div class="rm-stage" data-stage><svg class="rm-svg" viewBox="0 0 1000 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-svg></svg></div>
+<div class="rm-tabs" role="tablist" data-tabs></div>
+</section>
 </div>
 </div>
 </section>
@@ -387,6 +396,9 @@
 <span>WhatsApp</span>
 </a>
 <script src="/site.js" defer=""></script>
+<script src="/motion-mask.js?v=1" defer=""></script>
+<script src="/motion.js?v=1" defer=""></script>
+<script src="/route-map.js?v=1" defer=""></script>
 <!-- Meta Pixel -->
 <script>
 !function(f,b,e,v,n,t,s)
